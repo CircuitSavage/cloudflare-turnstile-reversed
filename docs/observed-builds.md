@@ -51,3 +51,4 @@ Each line records that the capture path still resolves a widget sitekey.
 - 2026-12-02T01:48Z  sitekey=3x00000000000000000000FF
 - 2026-12-04T06:40Z  sitekey=3x00000000000000000000FF
 - 2026-12-05T15:24Z  sitekey=3x00000000000000000000FF
+- 2026-12-07T18:53Z  sitekey=3x00000000000000000000FF
